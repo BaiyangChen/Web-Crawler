@@ -1,0 +1,3 @@
+git rm --cached rapport.pdf
+git rm --cached rapport.md
+git rm --cached INF2007_MiniProjet_BaiyangChen.zip
